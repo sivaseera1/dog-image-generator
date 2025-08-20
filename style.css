@@ -1,0 +1,32 @@
+.image{
+width: 380px;
+height: 500px;
+background-color: tomato;
+font-size: 18px;
+text-align: center;
+margin: 20px auto;
+padding-top:5px;
+border-radius: 10px;
+}
+
+
+.image>img{
+    width: 85%;
+    height: 70%;
+    padding-left: 10px;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+
+
+.image>button{
+    background-color: antiquewhite;
+    font-weight: bolder;
+    font-family: roboto;
+    margin: 12px 0px;
+    height: 30px;
+    width: 30%;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
